@@ -1,2 +1,2 @@
-kafka-python==2.0.2
+kafka-python==2.2.15
 pytest==8.2.2
